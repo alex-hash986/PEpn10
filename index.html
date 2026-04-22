@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт-визитка специалиста</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 18px;
+            background-color: #f8fafc;
+            color: #1e293b;
+            scroll-behavior: smooth;
+        }
+
+        .container-custom {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        .zoom-effect {
+            transition: transform 0.4s ease;
+        }
+
+        .zoom-container:hover .zoom-effect {
+            transform: scale(1.1);
+        }
+
+        .section-padding {
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+
+        .btn-shadow {
+            box-shadow: 0 4px 14px 0 rgba(37, 99, 235, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="min-h-screen flex flex-col items-center justify-center text-center bg-white border-b border-slate-100">
+        <div class="container-custom">
+            <div class="mb-8 zoom-container inline-block overflow-hidden rounded-2xl shadow-xl">
+                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=600" 
+                     alt="AI Technology" 
+                     class="w-full h-64 object-cover zoom-effect">
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">Сайт-визитка специалиста</h1>
+            <p class="text-xl text-blue-600 font-medium mb-10 italic">Современные решения с использованием нейросетей</p>
+            <a href="#contacts" class="btn-primary bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-full font-bold transition duration-300 btn-shadow inline-block">
+                Связаться со мной
+            </a>
+        </div>
+    </header>
+
+    <section id="about" class="section-padding bg-slate-50">
+        <div class="container-custom text-center">
+            <h2 class="text-3xl font-bold text-slate-800 mb-8 inline-block border-b-4 border-blue-500 pb-2">Обо мне</h2>
+            <div class="max-w-3xl mx-auto leading-relaxed">
+                <p class="mb-4">Я специалист, использующий современные нейросети для решения рабочих и творческих задач.</p>
+                <p>Помогаю быстро создавать тексты, изображения, презентации и другие цифровые материалы для личных и бизнес-целей.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section-padding bg-white">
+        <div class="container-custom text-center">
+            <h2 class="text-3xl font-bold text-slate-800 mb-12">Чем могу быть полезен</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow zoom-container">
+                    <div class="mb-4 overflow-hidden rounded-xl h-40">
+                        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&q=80&w=400" alt="Text Gen" class="w-full h-full object-cover zoom-effect">
+                    </div>
+                    <p class="font-bold">Генерация текстового контента</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow zoom-container">
+                    <div class="mb-4 overflow-hidden rounded-xl h-40">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=400" alt="Image Gen" class="w-full h-full object-cover zoom-effect">
+                    </div>
+                    <p class="font-bold">Создание изображений с помощью ИИ</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow zoom-container">
+                    <div class="mb-4 overflow-hidden rounded-xl h-40">
+                        <img src="https://images.unsplash.com/photo-1542744094-24638eff58bb?auto=format&fit=crop&q=80&w=400" alt="Presentations" class="w-full h-full object-cover zoom-effect">
+                    </div>
+                    <p class="font-bold">Подготовка презентаций и сайтов</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow zoom-container">
+                    <div class="mb-4 overflow-hidden rounded-xl h-40">
+                        <img src="https://images.unsplash.com/photo-1518433278988-d9bcda95634a?auto=format&fit=crop&q=80&w=400" alt="Automation" class="w-full h-full object-cover zoom-effect">
+                    </div>
+                    <p class="font-bold">Помощь в автоматизации задач</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="advantages" class="section-padding bg-slate-900 text-white">
+        <div class="container-custom">
+            <h2 class="text-3xl font-bold mb-12 text-center">Почему стоит обратиться ко мне</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 max-w-4xl mx-auto text-left">
+                <div class="flex items-start gap-4">
+                    <span class="text-blue-400 text-2xl font-bold">✓</span>
+                    <p>Использую современные нейросети</p>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="text-blue-400 text-2xl font-bold">✓</span>
+                    <p>Экономлю время и ресурсы</p>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="text-blue-400 text-2xl font-bold">✓</span>
+                    <p>Простые и понятные решения</p>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="text-blue-400 text-2xl font-bold">✓</span>
+                    <p>Индивидуальный подход</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="section-padding bg-white">
+        <div class="container-custom text-center">
+            <h2 class="text-3xl font-bold text-slate-800 mb-6">Связаться со мной</h2>
+            <p class="text-slate-600 mb-10 max-w-xl mx-auto">Готов ответить на ваши вопросы и обсудить задачи. Свяжитесь со мной удобным для вас способом.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <!-- Telegram Link -->
+                <a href="https://t.me/your_username" target="_blank" class="w-full sm:w-auto flex items-center justify-center gap-3 bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 rounded-xl transition duration-300 font-bold">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm4.462 8.816l-5.054 7.245c-.246.351-.767.422-1.101.15l-3.562-2.907c-.346-.282-.559-.703-.587-1.151-.027-.448.134-.886.448-1.205l.774-.774c.585-.585 1.54-.585 2.126 0l1.238 1.012 3.167-4.537c.587-.842 1.754-.936 2.459-.203l.423.441c.502.523.33 1.396-.331 1.951z"/></svg>
+                    Написать в Telegram
+                </a>
+                
+                <!-- Email Link -->
+                <a href="mailto:example@email.com" class="w-full sm:w-auto flex items-center justify-center gap-3 bg-slate-800 hover:bg-slate-900 text-white px-8 py-4 rounded-xl transition duration-300 font-bold">
+                    <svg class="w-6 h-6 fill-none stroke-current" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    Email для связи
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 border-t border-slate-100 text-center text-slate-400 text-sm bg-slate-50">
+        <div class="container-custom">
+            <p>© 2026 Сайт-визитка специалиста. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
